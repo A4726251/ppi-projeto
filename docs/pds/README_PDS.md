@@ -1,0 +1,30 @@
+# Documentação de PDS — IFCM Cuida
+
+## Identificação
+- **Integrante informado:** Alysson.
+- **Período geral informado:** outubro a dezembro de 2026.
+- **Quantidade e datas das sprints:** ainda não confirmadas.
+
+Este diretório organiza as evidências do processo de desenvolvimento. Os registros devem refletir atividades reais. Informações não confirmadas permanecem identificadas como pendentes.
+
+## Entregas de PDS
+- Backlog priorizado e Kanban no GitHub Projects.
+- Registros das sprints, com planejamento, responsabilidades e trabalho realizado.
+- Pelo menos 16 testes de sistema executáveis.
+- Instruções para executar os testes no README principal.
+- Evidências reais de desenvolvimento e validação.
+
+## Kanban
+O quadro deve conter as colunas:
+1. A Fazer
+2. Em Andamento
+3. Em Teste
+4. Concluído
+
+Cada tarefa deve registrar título, descrição, critérios de aceite, sprint, responsável e estado. Use Alysson como responsável de acordo com a informação fornecida, e atualize o estado conforme a situação real.
+
+## Sprints
+O período geral informado é outubro a dezembro de 2026. A quantidade e as datas individuais das sprints não foram lembradas e ainda precisam ser recuperadas. Não dividir esse período em sprints fictícias.
+
+## Evidências
+Associe atividades a links reais de commits, Issues, Pull Requests, execuções de testes ou capturas de tela. Não invente datas, resultados ou links.
