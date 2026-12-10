@@ -2,6 +2,20 @@
 
 Sistema web para registrar e acompanhar problemas de infraestrutura e manutenção escolar. Alunos, professores e funcionários podem abrir solicitações com descrição, local, categoria e foto; gestores atualizam prioridade, status e histórico.
 
+## Aplicação publicada
+
+A aplicação também está disponível para demonstração pela internet:
+
+**[Acessar o IFCM Cuida](https://ifcmcuida.vercel.app)**
+
+- Hospedagem da aplicação: Vercel.
+- Banco de dados: PostgreSQL hospedado no Supabase.
+- A conexão é configurada na Vercel pela variável de ambiente `DATABASE_URL`.
+- A chave de sessão é configurada pela variável `SECRET_KEY`.
+- Não coloque senhas, chaves ou URLs de conexão com credenciais neste README ou no repositório.
+
+Para acessar a versão publicada, faça seu cadastro pela própria aplicação. O acesso administrativo é concedido separadamente pelo responsável pelo banco de dados; não há senha administrativa pública documentada neste repositório.
+
 ## Funcionalidades
 
 - Cadastro, login e logout. Senhas são armazenadas com hash seguro.
@@ -9,7 +23,7 @@ Sistema web para registrar e acompanhar problemas de infraestrutura e manutenç�
 - Listagem e filtros por categoria, status e local.
 - Página de detalhes com histórico de atualizações.
 - Painel restrito a gestores para acompanhar solicitações e administrar categorias.
-- Banco relacional SQLite com usuários, categorias, solicitações e histórico.
+- Banco relacional SQLite no ambiente local e PostgreSQL no ambiente publicado.
 - Interface responsiva com Bootstrap.
 
 ## Requisitos
@@ -21,7 +35,7 @@ Sistema web para registrar e acompanhar problemas de infraestrutura e manutenç�
 
 ```powershell
 py -m venv .venv
-.\.venv\Scripts\Activate.ps1
+.\\.venv\\Scripts\\Activate.ps1
 pip install -r requirements.txt
 flask --app run.py init-db
 flask --app run.py seed-demo
@@ -41,7 +55,7 @@ Execute `seed-demo` somente em ambiente local:
 | Gestor | admin@ifcm.edu.br | Admin123! |
 | Aluno | aluno@ifcm.edu.br | Aluno123! |
 
-O comando também cria categorias iniciais. Não execute esse seed em ambiente público: as credenciais são públicas e servem apenas para demonstração local.
+O comando também cria categorias iniciais. **Não execute esse seed em ambiente público:** as credenciais são públicas e servem apenas para demonstração local.
 
 ## Testes de sistema
 
@@ -91,13 +105,19 @@ O GitHub Project deve conter exatamente estas colunas:
 
 Em cada cartão, registrem sprint, responsável, descrição, critérios de aceite, estado e evidência. Mantenha o quadro atualizado no [GitHub Projects](https://github.com/users/A4726251/projects/1).
 
-## Escopo de entrega
+## Implantação e limitações conhecidas
 
-A execução e demonstração do sistema serão realizadas localmente. **A publicação em hospedagem externa não faz parte dos requisitos desta entrega**, conforme informado pelo grupo. O arquivo `render.yaml` permanece no repositório como configuração opcional, mas não é uma pendência para concluir o projeto.
+A versão publicada foi configurada para executar na Vercel e utilizar o PostgreSQL do Supabase. As variáveis `DATABASE_URL` e `SECRET_KEY` devem permanecer cadastradas nas configurações de ambiente da hospedagem, sem serem incluídas no código-fonte.
 
-## Limitações
+**Armazenamento de fotos:** no deploy atual, os arquivos enviados são gravados em `/tmp/ifcm-cuida-uploads`. O envio e a visualização de imagens foram testados, mas esse diretório é temporário na Vercel. Portanto, não há garantia de que as fotos permaneçam disponíveis após reinicializações, substituição de instâncias ou novos deploys. Para armazenamento durável, é necessário integrar um serviço de arquivos persistente, como o Supabase Storage, e migrar a rotina de upload e leitura para esse serviço.
+
+Outros cuidados antes de uso institucional:
 
 - A implementação é um MVP acadêmico; não substitui canais oficiais de emergência.
 - Os relatos ficam visíveis aos usuários autenticados da comunidade escolar.
 - Para uso real, definir política de retenção, privacidade, backup, recuperação de senha e revisão institucional dos perfis de gestor.
 - Os registros individuais e as datas das sprints devem refletir o histórico real do grupo.
+
+## Escopo de entrega
+
+A publicação em hospedagem externa foi realizada como etapa adicional para permitir a demonstração e os testes pela internet. A demonstração também pode ser feita localmente, seguindo as instruções deste README.
