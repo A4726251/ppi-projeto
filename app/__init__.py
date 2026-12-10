@@ -11,10 +11,23 @@ def create_app(test_config=None):
     app = Flask(__name__, instance_relative_config=True)
     instance_dir = Path(app.instance_path)
     default_upload_dir = Path(app.root_path) / "static" / "uploads"
+    database_url = os.environ.get("DATABASE_URL")
+    if database_url:
+        if database_url.startswith("postgres://"):
+            database_url = database_url.replace("postgres://", "postgresql://", 1)
+        if database_url.startswith("postgresql://"):
+            database_url = database_url.replace(
+                "postgresql://", "postgresql+psycopg://", 1
+            )
+
     app.config.from_mapping(
         SECRET_KEY=os.environ.get("SECRET_KEY", "dev-only-change-this-secret-key"),
-        SQLALCHEMY_DATABASE_URI=os.environ.get(
-            "DATABASE_URL", f"sqlite:///{(instance_dir / 'ifcm.db').as_posix()}"
+        SQLALCHEMY_DATABASE_URI=database_url
+        or f"sqlite:///{(instance_dir / 'ifcm.db').as_posix()}",
+        SQLALCHEMY_ENGINE_OPTIONS=(
+            {"connect_args": {"prepare_threshold": None}}
+            if database_url and database_url.startswith("postgresql+psycopg://")
+            else {}
         ),
         SQLALCHEMY_TRACK_MODIFICATIONS=False,
         UPLOAD_FOLDER=os.environ.get("UPLOAD_FOLDER", str(default_upload_dir)),
