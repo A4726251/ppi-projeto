@@ -53,8 +53,8 @@ As tarefas abaixo organizam o backlog funcional descrito na documentação do pr
 - **Critérios de aceite:** pelo menos 16 testes de sistema executáveis; cobertura da interação até resposta/persistência; `pytest -q` executa sem falhas.
 - **Sprint:** não confirmada.
 - **Responsável informado:** Alysson.
-- **Estado:** não marcar como concluído sem executar e conferir.
-- **Evidência:** anexar a saída real do `pytest -q`.
+- **Estado:** Concluído — 22 testes aprovados.
+- **Evidência:** execução local de `python -m pytest -q` apresentada em captura: **22 passed, 7 warnings in 10.16s**. Os avisos são de depreciação do WTForms; não houve falhas.
 
 ## 7. Preparar implantação
 - **Prioridade:** Média
@@ -62,7 +62,7 @@ As tarefas abaixo organizam o backlog funcional descrito na documentação do pr
 - **Critérios de aceite:** aplicação inicia com Gunicorn; banco e imagens usam armazenamento persistente; chave secreta vem de variável de ambiente.
 - **Sprint:** não confirmada.
 - **Responsável informado:** Alysson.
-- **Estado:** verificar.
+- **Estado:** configuração presente em `render.yaml`; publicação ainda não confirmada.
 - **Evidência:** link público e logs sem segredos, se implantado.
 
 ## 8. Finalizar apresentação e registros
