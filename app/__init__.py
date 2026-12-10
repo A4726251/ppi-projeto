@@ -10,7 +10,11 @@ from app.extensions import csrf, db, login_manager
 def create_app(test_config=None):
     app = Flask(__name__, instance_relative_config=True)
     instance_dir = Path(app.instance_path)
-    default_upload_dir = Path(app.root_path) / "static" / "uploads"
+    default_upload_dir = (
+        Path("/tmp/ifcm-cuida-uploads")
+        if os.environ.get("VERCEL")
+        else Path(app.root_path) / "static" / "uploads"
+    )
     database_url = os.environ.get("DATABASE_URL")
     if database_url:
         if database_url.startswith("postgres://"):
