@@ -65,6 +65,24 @@ def create_app(test_config=None):
     with app.app_context():
         db.create_all()
 
+        # Garante categorias iniciais também no banco recém-criado da nuvem.
+        # A operação é idempotente e não cria contas de demonstração.
+        from app.models import Category
+
+        if not Category.query.first():
+            starter_categories = [
+                ("Elétrica", "Lâmpadas, tomadas e instalações elétricas."),
+                ("Hidráulica", "Vazamentos, torneiras e instalações hidráulicas."),
+                ("Estrutura", "Portas, janelas, fechaduras, salas e áreas comuns."),
+                ("Equipamentos", "Computadores, ventiladores e outros equipamentos."),
+                ("Limpeza e conservação", "Banheiros, pátios e conservação dos espaços."),
+            ]
+            db.session.add_all(
+                Category(name=name, description=description)
+                for name, description in starter_categories
+            )
+            db.session.commit()
+
     @app.cli.command("seed-demo")
     def seed_demo():
         """Create local demonstration accounts and starter categories."""
