@@ -8,7 +8,13 @@ from app.extensions import csrf, db, login_manager
 
 
 def create_app(test_config=None):
-    app = Flask(__name__, instance_relative_config=True)
+    app = Flask(
+        __name__,
+        instance_relative_config=True,
+        instance_path=(
+            "/tmp/ifcm-cuida-instance" if os.environ.get("VERCEL") else None
+        ),
+    )
     instance_dir = Path(app.instance_path)
     default_upload_dir = (
         Path("/tmp/ifcm-cuida-uploads")
