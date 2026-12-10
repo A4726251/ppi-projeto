@@ -48,8 +48,14 @@ O comando também cria categorias iniciais. Não execute esse seed em produção
 Os testes exercitam formulários, autenticação, autorização, filtros, persistência, histórico, categorias e envio de imagens usando um banco temporário:
 
 ```powershell
-pytest -q
+python -m pytest -q
 ```
+
+A execução local registrada em 10/12/2026 apresentou **22 testes aprovados**. Os 7 avisos exibidos são avisos de depreciação do WTForms, não falhas.
+
+### Integração contínua
+
+O GitHub Actions executa automaticamente `python -m pytest -q` em atualizações da branch `main` e em pull requests direcionados a ela. A primeira execução do fluxo **Testes de sistema** foi concluída com sucesso: [ver execução no GitHub Actions](https://github.com/A4726251/ppi-projeto/actions/runs/48454832031).
 
 ## Modelo de dados
 
