@@ -30,7 +30,7 @@ flask --app run.py run --debug
 
 Abra `http://127.0.0.1:5000`.
 
-O SQLite é criado em `instance/ifcm.db`; fotos ficam em `app/static/uploads/`. Para outro banco compatível com SQLAlchemy, configure `DATABASE_URL`. Configure também `SECRET_KEY` com um valor aleatório antes de disponibilizar o sistema na internet.
+O SQLite é criado em `instance/ifcm.db`; fotos ficam em `app/static/uploads/`. Para outro banco compatível com SQLAlchemy, configure `DATABASE_URL`. Configure também `SECRET_KEY` com um valor aleatório se for disponibilizar o sistema em outro ambiente.
 
 ### Contas locais de demonstração
 
@@ -41,7 +41,7 @@ Execute `seed-demo` somente em ambiente local:
 | Gestor | admin@ifcm.edu.br | Admin123! |
 | Aluno | aluno@ifcm.edu.br | Aluno123! |
 
-O comando também cria categorias iniciais. Não execute esse seed em produção: as credenciais são públicas e servem apenas para demonstração local. Em implantação, crie um gestor com credencial própria e remova ou altere qualquer conta de demonstração.
+O comando também cria categorias iniciais. Não execute esse seed em ambiente público: as credenciais são públicas e servem apenas para demonstração local.
 
 ## Testes de sistema
 
@@ -55,7 +55,7 @@ A execução local registrada em 10/12/2026 apresentou **22 testes aprovados**. 
 
 ### Integração contínua
 
-O GitHub Actions executa automaticamente `python -m pytest -q` em atualizações da branch `main` e em pull requests direcionados a ela. A primeira execução do fluxo **Testes de sistema** foi concluída com sucesso: [ver execução no GitHub Actions](https://github.com/A4726251/ppi-projeto/actions/runs/48454832031).
+O GitHub Actions executa automaticamente `python -m pytest -q` em atualizações da branch `main` e em pull requests direcionados a ela. A execução do fluxo **Testes de sistema** foi concluída com sucesso: [ver execução no GitHub Actions](https://github.com/A4726251/ppi-projeto/actions/runs/48455049356).
 
 ## Modelo de dados
 
@@ -68,7 +68,7 @@ Um usuário pode registrar várias solicitações; cada solicitação pertence a
 
 ## Backlog e processo de desenvolvimento
 
-Use um GitHub Project para acompanhar este backlog. Antes de iniciar cada sprint, selecione as tarefas, atribua responsáveis do grupo e defina o período de 15 dias. Ao mover uma tarefa para **Em Teste**, indique outro integrante como responsável pela verificação e registre a evidência; só mova para **Concluído** após atender aos critérios de aceite.
+O quadro de acompanhamento do grupo está no [GitHub Projects — Projeto 1](https://github.com/users/A4726251/projects/1). Antes de iniciar cada sprint, selecione as tarefas, atribua responsáveis do grupo e defina o período. Ao mover uma tarefa para **Em Teste**, indique outro integrante como responsável pela verificação e registre a evidência; só mova para **Concluído** após atender aos critérios de aceite.
 
 | Prioridade | Tarefa | Descrição | Critérios de aceite |
 |---|---|---|---|
@@ -78,7 +78,6 @@ Use um GitHub Project para acompanhar este backlog. Antes de iniciar cada sprint
 | Alta | Acompanhar solicitações | Exibir listagem, detalhes, filtros e histórico. | Filtros de categoria, status e local combinam corretamente; detalhes inexistentes retornam 404; mudanças ficam no histórico. |
 | Média | Administrar categorias | Permitir que gestores cadastrem, editem e desativem categorias. | Gestor consegue manter categorias; usuários comuns recebem 403; categorias inativas não podem ser usadas em novas solicitações. |
 | Alta | Testar fluxos do sistema | Implementar testes de sistema para autenticação, solicitações e gestão. | `pytest -q` executa pelo menos 16 testes sem falhas; os testes cobrem validações, permissões e persistência. |
-| Média | Preparar implantação | Configurar execução de produção e armazenamento persistente. | Aplicação inicia com Gunicorn; banco e imagens usam armazenamento persistente; `SECRET_KEY` vem do ambiente. |
 | Média | Finalizar apresentação e registros | Atualizar documentação, quadro, evidências e contribuição individual. | README permite configurar e testar; quadro e sprint refletem o trabalho real; cada integrante registra sua contribuição. |
 
 ### Kanban do grupo
@@ -90,22 +89,15 @@ O GitHub Project deve conter exatamente estas colunas:
 3. **Em Teste** — tarefas implementadas; registrar o integrante diferente do autor que realizou o teste.
 4. **Concluído** — tarefas que atendem aos critérios de aceite.
 
-Em cada cartão, registrem sprint, responsável, descrição, critérios de aceite, estado e evidência. O quadro do grupo, seus responsáveis e as evidências de sprint devem ser preenchidos e mantidos no GitHub; não são presumidos por este código.
+Em cada cartão, registrem sprint, responsável, descrição, critérios de aceite, estado e evidência. Mantenha o quadro atualizado no [GitHub Projects](https://github.com/users/A4726251/projects/1).
 
-## Implantação
+## Escopo de entrega
 
-O arquivo `render.yaml` descreve uma implantação no Render com Gunicorn e disco persistente para o SQLite e as imagens. Revise plano, cobrança e configuração atual da plataforma antes de criar o serviço. Em produção:
+A execução e demonstração do sistema serão realizadas localmente. **A publicação em hospedagem externa não faz parte dos requisitos desta entrega**, conforme informado pelo grupo. O arquivo `render.yaml` permanece no repositório como configuração opcional, mas não é uma pendência para concluir o projeto.
 
-1. Configure uma `SECRET_KEY` própria e credenciais de gestor não compartilhadas.
-2. Confirme que `/var/data` está em disco persistente e que o serviço pode gravar nele.
-3. Configure `DATABASE_URL` e `UPLOAD_FOLDER` para caminhos nesse volume.
-4. Execute o seed apenas localmente; crie as categorias e contas de produção com credenciais próprias.
-
-SQLite e o armazenamento local do serviço não são adequados para várias instâncias simultâneas sem um volume compartilhado; para essa escala, use um banco gerenciado e armazenamento de arquivos apropriado.
-
-## Limitações e próximos passos
+## Limitações
 
 - A implementação é um MVP acadêmico; não substitui canais oficiais de emergência.
 - Os relatos ficam visíveis aos usuários autenticados da comunidade escolar.
 - Para uso real, definir política de retenção, privacidade, backup, recuperação de senha e revisão institucional dos perfis de gestor.
-- O quadro Kanban, a divisão nominal de tarefas, os registros individuais e a implantação precisam ser concluídos pelo grupo.
+- Os registros individuais e as datas das sprints devem refletir o histórico real do grupo.
