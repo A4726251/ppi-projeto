@@ -118,6 +118,25 @@ Outros cuidados antes de uso institucional:
 - Para uso real, definir política de retenção, privacidade, backup, recuperação de senha e revisão institucional dos perfis de gestor.
 - Os registros individuais e as datas das sprints devem refletir o histórico real do grupo.
 
+
+## Apresentação final e entrega
+
+O roteiro completo para a apresentação de 7 minutos, com divisão das falas, demonstração das funcionalidades e checklist, está em [docs/pds/apresentacao-final.md](docs/pds/apresentacao-final.md).
+
+Links para a avaliação:
+
+- **Aplicação na nuvem:** https://ifcmcuida.vercel.app
+- **Repositório:** https://github.com/A4726251/ppi-projeto
+- **GitHub Projects:** https://github.com/users/A4726251/projects/1
+
+### Acesso do professor
+
+O usuário GitHub `@leosilva` possui permissão de leitura neste repositório, permitindo visualizar o código e os documentos. O acesso ao GitHub Projects é separado do acesso ao repositório e deve ser conferido nas configurações do próprio quadro: abra o projeto, acesse o menu de configurações/gerenciamento de acesso e adicione `@leosilva` com a permissão solicitada pela disciplina. Não considere essa etapa concluída até confirmar que o professor consegue abrir o quadro.
+
+### Contas para demonstração
+
+As contas devem ser testadas diretamente na aplicação antes da apresentação. Não publicamos senhas pessoais nem credenciais administrativas neste repositório. Utilize uma conta de demonstração própria, com dados fictícios, e compartilhe credenciais com o professor somente por um canal apropriado indicado pela disciplina, se isso for solicitado. A conta administrativa pessoal não deve ser usada como conta pública de demonstração.
+
 ## Escopo de entrega
 
 A publicação em hospedagem externa foi realizada como etapa adicional para permitir a demonstração e os testes pela internet. A demonstração também pode ser feita localmente, seguindo as instruções deste README.
