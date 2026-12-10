@@ -53,8 +53,9 @@ As tarefas abaixo organizam o backlog funcional descrito na documentação do pr
 - **Critérios de aceite:** pelo menos 16 testes de sistema executáveis; cobertura da interação até resposta/persistência; `pytest -q` executa sem falhas.
 - **Sprint:** não confirmada.
 - **Responsável informado:** Alysson.
-- **Estado:** Concluído — 22 testes aprovados.
-- **Evidência:** execução local de `python -m pytest -q` apresentada em captura: **22 passed, 7 warnings in 10.16s**. Os avisos são de depreciação do WTForms; não houve falhas.
+- **Estado:** Concluído — 22 testes aprovados localmente e execução automática aprovada no GitHub Actions.
+- **Evidência local:** captura da execução de `python -m pytest -q`: **22 passed, 7 warnings in 10.16s**. Os avisos são de depreciação do WTForms; não houve falhas.
+- **Evidência CI:** [execução do GitHub Actions concluída com sucesso](https://github.com/A4726251/ppi-projeto/actions/runs/48454832031).
 
 ## 7. Preparar implantação
 - **Prioridade:** Média
