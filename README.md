@@ -35,7 +35,7 @@ Para acessar a versão publicada, faça seu cadastro pela própria aplicação. 
 
 ```powershell
 py -m venv .venv
-.\\.venv\\Scripts\\Activate.ps1
+.\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 flask --app run.py init-db
 flask --app run.py seed-demo
