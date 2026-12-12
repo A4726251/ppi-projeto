@@ -4,7 +4,7 @@
 
 - **Projeto:** IFCM Cuida
 - **Integrante e responsável:** Alysson Daniel
-- **Período geral informado:** outubro a dezembro de 2026
+- **Período de desenvolvimento:** outubro a dezembro de 2026
 - **Modalidade de desenvolvimento:** individual
 - **Quantidade, duração e datas das sprints:** não foram registradas/confirmadas.
 
