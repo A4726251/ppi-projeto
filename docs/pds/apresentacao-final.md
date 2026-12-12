@@ -103,7 +103,7 @@ Obrigado pela atenção!”
 
 Os materiais podem ser disponibilizados no repositório do GitHub ou na tarefa da disciplina no Google Sala de Aula, conforme a orientação do professor. O acesso ao repositório e ao GitHub Projects deve ser conferido separadamente.
 
-Utilizem contas de demonstração próprias, com dados fictícios. Não coloquem no README ou na apresentação senhas pessoais, chaves secretas, tokens ou a URL de conexão do banco. A conta administrativa pessoal não deve ser divulgada como credencial pública.
+As credenciais públicas das contas de demonstração (administrador e usuário comum) estão documentadas na seção **Contas de demonstração da aplicação publicada** do README principal. Utilize exclusivamente essas contas durante a apresentação. Não divulgue chaves secretas, tokens, senhas pessoais ou a URL de conexão do banco.
 
 ## Observação sobre as fotografias
 
