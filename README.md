@@ -68,7 +68,7 @@ Os testes exercitam formulários, autenticação, autorização, filtros, persis
 python -m pytest -q
 ```
 
-A execução local registrada em 10/12/2026 apresentou **22 testes aprovados**. Os 7 avisos exibidos são avisos de depreciação do WTForms, não falhas.
+A execução local detalhada registrada em 12/12/2026 apresentou **22 testes aprovados**. Consulte [as evidências e a matriz de cobertura](docs/pds/execucao-testes.md). Os 7 avisos exibidos são avisos de depreciação do WTForms, não falhas.
 
 ### Integração contínua
 
@@ -85,7 +85,7 @@ Um usuário pode registrar várias solicitações; cada solicitação pertence a
 
 ## Backlog e processo de desenvolvimento
 
-O quadro de acompanhamento do grupo está no [GitHub Projects — Projeto 1](https://github.com/users/A4726251/projects/1). Antes de iniciar cada sprint, selecione as tarefas, atribua responsáveis do grupo e defina o período. Ao mover uma tarefa para **Em Teste**, indique outro integrante como responsável pela verificação e registre a evidência; só mova para **Concluído** após atender aos critérios de aceite.
+O quadro de acompanhamento individual está no [GitHub Projects — Projeto 1](https://github.com/users/A4726251/projects/1). Organize as tarefas por prioridade e etapa de desenvolvimento, registre o responsável (Alysson Daniel) e mantenha as evidências atualizadas. Ao mover uma tarefa para **Em Teste**, registre a execução e o resultado da verificação; mova para **Concluído** somente após atender aos critérios de aceite.
 
 | Prioridade | Tarefa | Descrição | Critérios de aceite |
 |---|---|---|---|
@@ -97,16 +97,16 @@ O quadro de acompanhamento do grupo está no [GitHub Projects — Projeto 1](htt
 | Alta | Testar fluxos do sistema | Implementar testes de sistema para autenticação, solicitações e gestão. | `pytest -q` executa pelo menos 16 testes sem falhas; os testes cobrem validações, permissões e persistência. |
 | Média | Finalizar apresentação e registros | Atualizar documentação, quadro, evidências e contribuição individual. | README permite configurar e testar; quadro e sprint refletem o trabalho real; cada integrante registra sua contribuição. |
 
-### Kanban do grupo
+### Kanban do projeto
 
 O GitHub Project deve conter exatamente estas colunas:
 
 1. **A Fazer** — tarefas priorizadas que ainda não começaram.
 2. **Em Andamento** — tarefas em desenvolvimento.
-3. **Em Teste** — tarefas implementadas; registrar o integrante diferente do autor que realizou o teste.
+3. **Em Teste** — tarefas implementadas que estão passando por verificação; registre o teste realizado e sua evidência, mesmo quando o desenvolvimento e a verificação forem feitos pelo mesmo integrante.
 4. **Concluído** — tarefas que atendem aos critérios de aceite.
 
-Em cada cartão, registrem sprint, responsável, descrição, critérios de aceite, estado e evidência. Mantenha o quadro atualizado no [GitHub Projects](https://github.com/users/A4726251/projects/1).
+Em cada cartão, registre etapa de desenvolvimento (quando identificável), responsável, descrição, critérios de aceite, estado e evidência. Mantenha o quadro atualizado no [GitHub Projects](https://github.com/users/A4726251/projects/1).
 
 ## Implantação e configuração
 
@@ -128,7 +128,7 @@ Outros cuidados antes de uso institucional:
 - A implementação é um MVP acadêmico; não substitui canais oficiais de emergência.
 - Os relatos ficam visíveis aos usuários autenticados da comunidade escolar.
 - Para uso real, definir política de retenção, privacidade, backup, recuperação de senha e revisão institucional dos perfis de gestor.
-- Os registros individuais e as datas das sprints devem refletir o histórico real do grupo.
+- Os registros individuais e as datas das sprints devem refletir o histórico real do desenvolvimento individual.
 
 ## Apresentação final e entrega
 
