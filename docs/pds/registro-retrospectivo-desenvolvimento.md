@@ -30,6 +30,8 @@ Como o projeto foi desenvolvido individualmente, não houve divisão de tarefas 
 
 **Responsável:** Alysson Daniel.
 
+**Data:** não foi possível determinar um intervalo específico para este ciclo. O histórico registra o primeiro commit do repositório em **30/10/2026**, mas esse registro isolado não comprova a data de execução de todas as atividades descritas.
+
 **Trabalho realizado, conforme a estrutura e a documentação do projeto:**
 - Organização da aplicação utilizando Python e Flask.
 - Estruturação das rotas, páginas e componentes da aplicação.
@@ -45,6 +47,8 @@ Como o projeto foi desenvolvido individualmente, não houve divisão de tarefas 
 **Planejamento:** implementar o fluxo principal de utilização, permitindo que os usuários acessem o sistema, registrem problemas e acompanhem as informações cadastradas.
 
 **Responsável:** Alysson Daniel.
+
+**Data:** não foi possível determinar um intervalo específico para este ciclo com os commits disponíveis; as funcionalidades estão documentadas no estado atual do projeto, mas não há evidência suficiente para atribuir datas de implementação a cada uma delas.
 
 **Trabalho realizado, conforme as funcionalidades documentadas no projeto:**
 - Implementação de cadastro, login e logout.
@@ -63,6 +67,8 @@ Como o projeto foi desenvolvido individualmente, não houve divisão de tarefas 
 
 **Responsável:** Alysson Daniel.
 
+**Datas com evidências relacionadas:** **09/12/2026 a 11/12/2026**, período em que o histórico registra commits de testes e integração contínua, cadastro automático de categorias e regra de acesso às solicitações arquivadas. Essas datas indicam os registros encontrados, não necessariamente o início do desenvolvimento de cada funcionalidade.
+
 **Trabalho realizado, conforme as funcionalidades e evidências documentadas:**
 - Implementação da área administrativa para acompanhamento das solicitações.
 - Recursos de alteração de status e prioridade e gerenciamento de categorias.
@@ -79,6 +85,8 @@ Como o projeto foi desenvolvido individualmente, não houve divisão de tarefas 
 **Planejamento:** preparar a aplicação para execução em ambiente de hospedagem, corrigir problemas encontrados na configuração e finalizar os materiais de entrega.
 
 **Responsável:** Alysson Daniel.
+
+**Datas com evidências relacionadas:** **09/12/2026 a 11/12/2026**, período em que foram registrados ajustes de conexão com o PostgreSQL/Supabase, compatibilidade com a Vercel e integração/correções do Supabase Storage. A documentação e a apresentação também receberam atualizações em **12/12/2026**.
 
 **Trabalho realizado, com evidências no histórico recente do GitHub:**
 - Ajustes de compatibilidade da aplicação com a Vercel e configuração do ambiente.
