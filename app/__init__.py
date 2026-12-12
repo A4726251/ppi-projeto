@@ -42,12 +42,34 @@ def create_app(test_config=None):
         SQLALCHEMY_TRACK_MODIFICATIONS=False,
         UPLOAD_FOLDER=os.environ.get("UPLOAD_FOLDER", str(default_upload_dir)),
         MAX_CONTENT_LENGTH=5 * 1024 * 1024,
+        SUPABASE_URL=os.environ.get("SUPABASE_URL"),
+        SUPABASE_SERVICE_ROLE_KEY=os.environ.get("SUPABASE_SERVICE_ROLE_KEY"),
+        SUPABASE_STORAGE_BUCKET=os.environ.get(
+            "SUPABASE_STORAGE_BUCKET", "ifcm-cuida-fotos"
+        ),
     )
     if test_config:
         app.config.update(test_config)
 
     os.makedirs(app.instance_path, exist_ok=True)
     os.makedirs(app.config["UPLOAD_FOLDER"], exist_ok=True)
+
+    supabase_url = app.config.get("SUPABASE_URL")
+    supabase_key = app.config.get("SUPABASE_SERVICE_ROLE_KEY")
+    if bool(supabase_url) != bool(supabase_key):
+        raise RuntimeError(
+            "Configure SUPABASE_URL e SUPABASE_SERVICE_ROLE_KEY juntas."
+        )
+    if supabase_url and supabase_key:
+        from supabase import create_client
+
+        app.extensions["supabase_storage"] = create_client(
+            supabase_url, supabase_key
+        )
+    elif os.environ.get("VERCEL"):
+        raise RuntimeError(
+            "Configure SUPABASE_URL e SUPABASE_SERVICE_ROLE_KEY na Vercel."
+        )
 
     db.init_app(app)
     login_manager.init_app(app)

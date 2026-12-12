@@ -12,6 +12,13 @@ from app.models import Category, Report, ReportHistory
 reports_bp = Blueprint("reports", __name__)
 STATUSES = ("Aberto", "Em análise", "Em andamento", "Resolvido", "Arquivado")
 ALLOWED_IMAGE_EXTENSIONS = {"jpg", "jpeg", "png", "gif", "webp"}
+IMAGE_CONTENT_TYPES = {
+    "jpg": "image/jpeg",
+    "jpeg": "image/jpeg",
+    "png": "image/png",
+    "gif": "image/gif",
+    "webp": "image/webp",
+}
 
 
 @reports_bp.get("/")
@@ -22,6 +29,25 @@ def home():
 @reports_bp.get("/uploads/<path:filename>")
 @login_required
 def uploaded_file(filename):
+    storage_client = current_app.extensions.get("supabase_storage")
+    if storage_client:
+        try:
+            result = storage_client.storage.from_(
+                current_app.config["SUPABASE_STORAGE_BUCKET"]
+            ).create_signed_url(filename, 3600)
+            signed_url = (
+                result.get("signedURL")
+                or result.get("signedUrl")
+                or result.get("signed_url")
+            )
+            if not signed_url:
+                current_app.logger.error("Supabase Storage não retornou URL assinada.")
+                abort(404)
+            return redirect(signed_url)
+        except Exception:
+            current_app.logger.exception("Não foi possível gerar URL para a imagem.")
+            abort(404)
+
     return send_from_directory(current_app.config["UPLOAD_FOLDER"], filename)
 
 
@@ -76,8 +102,32 @@ def create_report():
             if extension not in ALLOWED_IMAGE_EXTENSIONS:
                 form.image.errors.append("Envie uma imagem JPG, PNG, GIF ou WEBP.")
                 return render_template("reports/new.html", form=form)
+
             image_filename = f"{uuid4().hex}.{extension}"
-            image.save(Path(current_app.config["UPLOAD_FOLDER"]) / image_filename)
+            storage_client = current_app.extensions.get("supabase_storage")
+            try:
+                if storage_client:
+                    image_bytes = image.read()
+                    storage_client.storage.from_(
+                        current_app.config["SUPABASE_STORAGE_BUCKET"]
+                    ).upload(
+                        image_filename,
+                        image_bytes,
+                        file_options={
+                            "content-type": IMAGE_CONTENT_TYPES[extension],
+                            "upsert": "false",
+                        },
+                    )
+                else:
+                    image.save(
+                        Path(current_app.config["UPLOAD_FOLDER"]) / image_filename
+                    )
+            except Exception:
+                current_app.logger.exception("Falha ao salvar imagem da solicitação.")
+                form.image.errors.append(
+                    "Não foi possível salvar a imagem. Tente novamente."
+                )
+                return render_template("reports/new.html", form=form)
 
         report = Report(
             title=form.title.data.strip(),

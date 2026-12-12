@@ -10,8 +10,10 @@ A aplicação também está disponível para demonstração pela internet:
 
 - Hospedagem da aplicação: Vercel.
 - Banco de dados: PostgreSQL hospedado no Supabase.
-- A conexão é configurada na Vercel pela variável de ambiente `DATABASE_URL`.
+- Fotos: Supabase Storage, no bucket privado `ifcm-cuida-fotos`.
+- A conexão com o banco é configurada na Vercel pela variável `DATABASE_URL`.
 - A chave de sessão é configurada pela variável `SECRET_KEY`.
+- O armazenamento de fotos usa `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY`, cadastradas somente no ambiente da Vercel.
 - Não coloque senhas, chaves ou URLs de conexão com credenciais neste README ou no repositório.
 
 Para acessar a versão publicada, faça seu cadastro pela própria aplicação. O acesso administrativo é concedido separadamente pelo responsável pelo banco de dados; não há senha administrativa pública documentada neste repositório.
@@ -24,6 +26,7 @@ Para acessar a versão publicada, faça seu cadastro pela própria aplicação. 
 - Página de detalhes com histórico de atualizações.
 - Painel restrito a gestores para acompanhar solicitações e administrar categorias.
 - Banco relacional SQLite no ambiente local e PostgreSQL no ambiente publicado.
+- Fotos armazenadas localmente durante o desenvolvimento e no Supabase Storage na aplicação publicada.
 - Interface responsiva com Bootstrap.
 
 ## Requisitos
@@ -105,11 +108,20 @@ O GitHub Project deve conter exatamente estas colunas:
 
 Em cada cartão, registrem sprint, responsável, descrição, critérios de aceite, estado e evidência. Mantenha o quadro atualizado no [GitHub Projects](https://github.com/users/A4726251/projects/1).
 
-## Implantação e limitações conhecidas
+## Implantação e configuração
 
-A versão publicada foi configurada para executar na Vercel e utilizar o PostgreSQL do Supabase. As variáveis `DATABASE_URL` e `SECRET_KEY` devem permanecer cadastradas nas configurações de ambiente da hospedagem, sem serem incluídas no código-fonte.
+A aplicação publicada executa na Vercel, utiliza PostgreSQL do Supabase e armazena as imagens no Supabase Storage. Cadastre as variáveis abaixo em **Vercel → Project → Settings → Environment Variables**, para Production e Preview:
 
-**Armazenamento de fotos:** no deploy atual, os arquivos enviados são gravados em `/tmp/ifcm-cuida-uploads`. O envio e a visualização de imagens foram testados, mas esse diretório é temporário na Vercel. Portanto, não há garantia de que as fotos permaneçam disponíveis após reinicializações, substituição de instâncias ou novos deploys. Para armazenamento durável, é necessário integrar um serviço de arquivos persistente, como o Supabase Storage, e migrar a rotina de upload e leitura para esse serviço.
+| Variável | Finalidade |
+|---|---|
+| `DATABASE_URL` | URL de conexão PostgreSQL do Supabase. |
+| `SECRET_KEY` | Chave secreta de sessão do Flask. |
+| `SUPABASE_URL` | URL do projeto Supabase. |
+| `SUPABASE_SERVICE_ROLE_KEY` | Chave secreta usada somente no servidor para enviar arquivos ao Storage. |
+
+O bucket `ifcm-cuida-fotos` deve existir no Supabase Storage e permanecer privado. A aplicação gera URLs assinadas temporárias para exibir imagens somente a usuários autenticados. A chave `SUPABASE_SERVICE_ROLE_KEY` tem acesso privilegiado e não deve ser exposta no navegador, no repositório ou em mensagens.
+
+No ambiente local, sem as variáveis do Storage, as fotos continuam sendo gravadas em `app/static/uploads/`. Na Vercel, as imagens são enviadas ao bucket persistente, em vez de depender do diretório temporário `/tmp`.
 
 Outros cuidados antes de uso institucional:
 
@@ -117,7 +129,6 @@ Outros cuidados antes de uso institucional:
 - Os relatos ficam visíveis aos usuários autenticados da comunidade escolar.
 - Para uso real, definir política de retenção, privacidade, backup, recuperação de senha e revisão institucional dos perfis de gestor.
 - Os registros individuais e as datas das sprints devem refletir o histórico real do grupo.
-
 
 ## Apresentação final e entrega
 
