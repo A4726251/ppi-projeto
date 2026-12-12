@@ -1,21 +1,34 @@
 # Contribuições individuais — IFCM Cuida
 
-## Integrante informado
-**Alysson**
+## Integrante
 
-Foi informado que Alysson realizou todas as atividades do projeto. As atividades específicas ainda devem ser detalhadas e, sempre que possível, associadas a commits, Issues, arquivos ou outras evidências.
+**Alysson Daniel**
 
-| Integrante | Participação informada | Detalhamento e evidências |
-|---|---|---|
-| Alysson | Realizou todas as atividades do projeto, conforme informação fornecida. | Completar com atividades específicas, arquivos/funcionalidades, links de commits e testes realizados. |
+O projeto foi desenvolvido individualmente. Todas as atividades de planejamento, implementação, testes e documentação ficaram sob responsabilidade de Alysson Daniel. Não houve divisão de tarefas entre integrantes.
 
-## Detalhamento a preencher
-- **Planejamento e organização:** [descrever]
-- **Implementação da aplicação:** [funcionalidades desenvolvidas]
-- **Banco de dados:** [atividades realizadas]
-- **Interface:** [atividades realizadas]
-- **Testes:** [testes criados e executados]
-- **Documentação:** [arquivos produzidos]
-- **Implantação:** [atividades realizadas, se houver]
+## Atividades realizadas
 
-Não atribuir datas, commits ou resultados sem confirmação.
+| Área | Contribuição individual |
+|---|---|
+| Planejamento e organização | Organização das funcionalidades e prioridades do projeto no backlog e acompanhamento das tarefas no GitHub Projects. |
+| Estrutura e back-end | Desenvolvimento da aplicação utilizando Python e Flask, organização das rotas e implementação das regras de funcionamento. |
+| Autenticação e segurança | Implementação de cadastro, login, logout, armazenamento de senhas com hash e restrições de acesso conforme o perfil. |
+| Banco de dados | Modelagem e integração da persistência com SQLAlchemy, SQLite no ambiente local e PostgreSQL no ambiente publicado. |
+| Funcionalidades principais | Implementação do registro, listagem, filtros, detalhes e histórico das solicitações de infraestrutura. |
+| Administração | Implementação de recursos de gestão de solicitações, alteração de status e prioridade e gerenciamento de categorias. |
+| Arquivos e fotografias | Implementação do envio de fotografias e integração com Supabase Storage no ambiente publicado. |
+| Testes | Criação e execução dos testes automatizados. A execução detalhada registrada apresentou 22 testes aprovados e nenhum teste com falha. |
+| Documentação | Elaboração e atualização do README, backlog, registros retrospectivos de desenvolvimento, evidências de testes e roteiro de apresentação. |
+| Ajustes de execução e implantação | Correções de configuração e compatibilidade para execução local e ambiente publicado. |
+
+## Evidências
+
+- [Repositório do IFCM Cuida](https://github.com/A4726251/ppi-projeto)
+- [Backlog do projeto](./backlog.md)
+- [Registro retrospectivo das etapas de desenvolvimento](./registro-retrospectivo-desenvolvimento.md)
+- [Evidências de execução dos testes](./execucao-testes.md)
+- [Quadro GitHub Projects](https://github.com/users/A4726251/projects/1)
+
+## Declaração de participação
+
+Alysson Daniel foi o único integrante e realizou as atividades descritas neste documento. As contribuições estão organizadas por área de trabalho, sem atribuição de tarefas a outros participantes.
