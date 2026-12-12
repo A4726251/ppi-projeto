@@ -5,16 +5,16 @@
 **Repositório:** https://github.com/A4726251/ppi-projeto  
 **GitHub Projects:** https://github.com/users/A4726251/projects/1
 
-Roteiro organizado conforme os três critérios da atividade: contexto do projeto, tecnologias utilizadas e demonstração da aplicação na nuvem. Os três integrantes participam.
+Roteiro organizado conforme os três critérios da atividade: contexto do projeto, tecnologias utilizadas e demonstração da aplicação na nuvem. A apresentação será realizada individualmente por Alysson, responsável por todo o desenvolvimento do projeto.
 
 ## Distribuição do tempo
 
-| Parte | Integrante | Tempo |
+| Parte | Responsável | Tempo |
 |---|---|---:|
 | Contexto: problema, público-alvo e solução | Alysson | 1min30s |
-| Tecnologias utilizadas | Pedro | 1min30s |
-| Demonstração da aplicação e encerramento | Arthur | 4min |
-| **Total** | **Todos** | **7 minutos** |
+| Tecnologias utilizadas | Alysson | 1min30s |
+| Demonstração da aplicação e encerramento | Alysson | 4min |
+| **Total** | **Alysson** | **7 minutos** |
 
 ## 1. Contexto do projeto — 1min30s
 
@@ -30,7 +30,7 @@ Nossa solução é uma aplicação web na qual o usuário pode registrar um prob
 
 ## 2. Tecnologias utilizadas — 1min30s
 
-**Pedro:**
+**Alysson:**
 
 “No desenvolvimento do IFCM Cuida, utilizamos Python com o framework Flask no back-end. O Flask organiza as rotas, processa os formulários, aplica as regras do sistema e controla a autenticação.
 
@@ -44,7 +44,7 @@ Além disso, implementamos autenticação, armazenamento de senhas com hash e co
 
 ## 3. Demonstração da aplicação na nuvem — 4 minutos
 
-**Arthur:**
+**Alysson:**
 
 “Agora vamos demonstrar o funcionamento do IFCM Cuida diretamente na aplicação publicada na nuvem.”
 
