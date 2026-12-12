@@ -55,6 +55,14 @@ def create_app(test_config=None):
     os.makedirs(app.config["UPLOAD_FOLDER"], exist_ok=True)
 
     supabase_url = app.config.get("SUPABASE_URL")
+    if supabase_url:
+        # Aceita tanto a URL-base do projeto quanto a URL da Data API.
+        # O cliente Supabase precisa receber apenas a origem do projeto.
+        supabase_url = supabase_url.rstrip("/")
+        if supabase_url.endswith("/rest/v1"):
+            supabase_url = supabase_url[:-len("/rest/v1")]
+        app.config["SUPABASE_URL"] = supabase_url
+
     supabase_key = app.config.get("SUPABASE_SERVICE_ROLE_KEY")
     if bool(supabase_url) != bool(supabase_key):
         raise RuntimeError(
