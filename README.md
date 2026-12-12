@@ -14,9 +14,11 @@ A aplicação também está disponível para demonstração pela internet:
 - A conexão com o banco é configurada na Vercel pela variável `DATABASE_URL`.
 - A chave de sessão é configurada pela variável `SECRET_KEY`.
 - O armazenamento de fotos usa `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY`, cadastradas somente no ambiente da Vercel.
-- Não coloque senhas, chaves ou URLs de conexão com credenciais neste README ou no repositório.
+- Não coloque chaves de serviço, senhas de banco ou URLs de conexão com credenciais neste README ou no repositório.
 
-Para acessar a versão publicada, faça seu cadastro pela própria aplicação. O acesso administrativo é concedido separadamente pelo responsável pelo banco de dados; não há senha administrativa pública documentada neste repositório.
+Para acessar a versão publicada, faça seu cadastro pela própria aplicação. O acesso administrativo de demonstração é disponibilizado ao professor de forma privada:
+- **E-mail da conta administrativa:** alysson1994@gmail.com
+- **Senha:** compartilhada separadamente, fora do repositório.
 
 ## Funcionalidades
 
@@ -38,11 +40,11 @@ Para acessar a versão publicada, faça seu cadastro pela própria aplicação. 
 
 ```powershell
 py -m venv .venv
-.\.venv\Scripts\Activate.ps1
+.\\.venv\\Scripts\\Activate.ps1
 pip install -r requirements.txt
-flask --app run.py init-db
-flask --app run.py seed-demo
-flask --app run.py run --debug
+python -m flask --app run.py init-db
+python -m flask --app run.py seed-demo
+python -m flask --app run.py run --debug
 ```
 
 Abra `http://127.0.0.1:5000`.
@@ -86,6 +88,8 @@ Um usuário pode registrar várias solicitações; cada solicitação pertence a
 ## Backlog e processo de desenvolvimento
 
 O quadro de acompanhamento individual está no [GitHub Projects — Projeto 1](https://github.com/users/A4726251/projects/1). Organize as tarefas por prioridade e etapa de desenvolvimento, registre o responsável (Alysson Daniel) e mantenha as evidências atualizadas. Ao mover uma tarefa para **Em Teste**, registre a execução e o resultado da verificação; mova para **Concluído** somente após atender aos critérios de aceite.
+
+O registro retrospectivo das etapas, organizado em quatro ciclos de trabalho (sem atribuir datas ou quantidade fictícia às sprints originais), está disponível em **[Registro retrospectivo das etapas de desenvolvimento](docs/pds/registro-retrospectivo-desenvolvimento.md)**.
 
 | Prioridade | Tarefa | Descrição | Critérios de aceite |
 |---|---|---|---|
@@ -132,21 +136,18 @@ Outros cuidados antes de uso institucional:
 
 ## Apresentação final e entrega
 
-O roteiro completo para a apresentação de 7 minutos, com divisão das falas, demonstração das funcionalidades e checklist, está em [docs/pds/apresentacao-final.md](docs/pds/apresentacao-final.md).
+O roteiro completo para a apresentação de 7 minutos, com demonstração das funcionalidades e checklist, está em [docs/pds/apresentacao-final.md](docs/pds/apresentacao-final.md).
 
 Links para a avaliação:
 
 - **Aplicação na nuvem:** https://ifcmcuida.vercel.app
 - **Repositório:** https://github.com/A4726251/ppi-projeto
 - **GitHub Projects:** https://github.com/users/A4726251/projects/1
+- **Etapas retrospectivas do desenvolvimento:** [abrir documento](docs/pds/registro-retrospectivo-desenvolvimento.md)
 
 ### Acesso do professor
 
 O usuário GitHub `@leosilva` possui permissão de leitura neste repositório, permitindo visualizar o código e os documentos. O acesso ao GitHub Projects é separado do acesso ao repositório e deve ser conferido nas configurações do próprio quadro: abra o projeto, acesse o menu de configurações/gerenciamento de acesso e adicione `@leosilva` com a permissão solicitada pela disciplina. Não considere essa etapa concluída até confirmar que o professor consegue abrir o quadro.
-
-### Contas para demonstração
-
-As contas devem ser testadas diretamente na aplicação antes da apresentação. Não publicamos senhas pessoais nem credenciais administrativas neste repositório. Utilize uma conta de demonstração própria, com dados fictícios, e compartilhe credenciais com o professor somente por um canal apropriado indicado pela disciplina, se isso for solicitado. A conta administrativa pessoal não deve ser usada como conta pública de demonstração.
 
 ## Escopo de entrega
 
