@@ -9,7 +9,7 @@ Este diretório organiza as evidências do processo de desenvolvimento. Os regis
 
 ## Entregas de PDS
 - Backlog priorizado e Kanban no GitHub Projects.
-- Registros das sprints, com planejamento, responsabilidades e trabalho realizado.
+- Registro retrospectivo das etapas de desenvolvimento, com planejamento, responsabilidades e trabalho realizado: [registro-retrospectivo-desenvolvimento.md](./registro-retrospectivo-desenvolvimento.md).
 - Pelo menos 16 testes de sistema executáveis.
 - Instruções para executar os testes no README principal.
 - Evidências reais de desenvolvimento e validação.
