@@ -66,6 +66,10 @@ def uploaded_file(filename):
 @login_required
 def list_reports():
     query = Report.query.join(Category)
+    # Solicitações arquivadas ficam visíveis somente para gestores.
+    if not current_user.is_admin:
+        query = query.filter(Report.status != "Arquivado")
+
     category_id = request.args.get("categoria", type=int)
     status = request.args.get("status", "")
     location = request.args.get("local", "").strip()
@@ -85,7 +89,9 @@ def list_reports():
         selected_category=category_id,
         selected_status=status if status in STATUSES else "",
         selected_location=location,
-        statuses=STATUSES,
+        statuses=STATUSES if current_user.is_admin else tuple(
+            item for item in STATUSES if item != "Arquivado"
+        ),
     )
 
 
@@ -166,6 +172,9 @@ def create_report():
 def report_detail(report_id):
     report = db.session.get(Report, report_id)
     if report is None:
+        abort(404)
+    # Impede que usuários comuns acessem solicitações arquivadas pelo link direto.
+    if report.status == "Arquivado" and not current_user.is_admin:
         abort(404)
     update_form = None
     if current_user.is_admin:
