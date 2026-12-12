@@ -13,6 +13,7 @@ Este diretório reúne as evidências do processo de desenvolvimento. Os registr
 - Registro das contribuições individuais: [contribuicoes.md](./contribuicoes.md).
 - Evidências de execução dos testes, incluindo os 22 testes aprovados: [execucao-testes.md](./execucao-testes.md).
 - Instruções para executar os testes no README principal.
+- Contas de demonstração da aplicação publicada (perfis administrador e usuário comum), documentadas no [README principal](../../README.md#contas-de-demonstração-da-aplicação-publicada).
 - Evidências reais de desenvolvimento e validação.
 
 ## Kanban
