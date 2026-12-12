@@ -16,9 +16,18 @@ A aplicação também está disponível para demonstração pela internet:
 - O armazenamento de fotos usa `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY`, cadastradas somente no ambiente da Vercel.
 - Não coloque chaves de serviço, senhas de banco ou URLs de conexão com credenciais neste README ou no repositório.
 
-Para acessar a versão publicada, faça seu cadastro pela própria aplicação. O acesso administrativo de demonstração é disponibilizado ao professor de forma privada:
-- **E-mail da conta administrativa:** alysson1994@gmail.com
-- **Senha:** compartilhada separadamente, fora do repositório.
+### Contas de demonstração da aplicação publicada
+
+Utilize as contas abaixo para testar os dois perfis diretamente em https://ifcmcuida.vercel.app:
+
+| Perfil | E-mail | Senha |
+|---|---|---|
+| Administrador | alysson1994@gmail.com | alyyy677821 |
+| Usuário comum | alyssondaniel666@gmail.com | alyyy677821 |
+
+A conta administrativa permite verificar o painel de gestão, a atualização de status e prioridade e o gerenciamento de categorias. A conta comum permite testar o registro e o acompanhamento de ocorrências.
+
+**Atenção:** estas são credenciais públicas, criadas exclusivamente para demonstração acadêmica. Não reutilize essa senha em contas pessoais ou em outros serviços.
 
 ## Funcionalidades
 
