@@ -1,11 +1,11 @@
 # Documentação de PDS — IFCM Cuida
 
 ## Identificação
-- **Integrante informado:** Alysson.
-- **Período geral informado:** outubro a dezembro de 2026.
-- **Quantidade e datas das sprints:** ainda não confirmadas.
+- **Integrante:** Alysson Daniel.
+- **Período de desenvolvimento:** outubro a dezembro de 2026.
+- **Quantidade e datas das sprints:** não foram recuperadas.
 
-Este diretório organiza as evidências do processo de desenvolvimento. Os registros devem refletir atividades reais. Informações não confirmadas permanecem identificadas como pendentes.
+Este diretório reúne as evidências do processo de desenvolvimento. Os registros refletem as atividades documentadas; informações que não puderam ser confirmadas permanecem indicadas como não recuperadas.
 
 ## Entregas de PDS
 - Backlog priorizado e Kanban no GitHub Projects.
@@ -22,10 +22,10 @@ O quadro deve conter as colunas:
 3. Em Teste
 4. Concluído
 
-Cada tarefa deve registrar título, descrição, critérios de aceite, sprint, responsável e estado. Use Alysson como responsável de acordo com a informação fornecida, e atualize o estado conforme a situação real.
+Cada tarefa deve registrar título, descrição, critérios de aceite, sprint, responsável e estado. O responsável pelo desenvolvimento é Alysson Daniel; o estado deve ser atualizado conforme a situação real.
 
 ## Sprints
-O período geral informado é outubro a dezembro de 2026. A quantidade e as datas individuais das sprints não foram lembradas e ainda precisam ser recuperadas. Não dividir esse período em sprints fictícias.
+O período de desenvolvimento registrado é outubro a dezembro de 2026. A quantidade e as datas individuais das sprints não foram recuperadas. O período não foi dividido em sprints fictícias.
 
 ## Evidências
-Associe atividades a links reais de commits, Issues, Pull Requests, execuções de testes ou capturas de tela. Não invente datas, resultados ou links.
+As atividades devem ser associadas a links reais de commits, Issues, Pull Requests, execuções de testes ou capturas de tela. Não foram acrescentadas datas, resultados ou links sem evidência.
