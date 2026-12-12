@@ -43,6 +43,17 @@ def uploaded_file(filename):
             if not signed_url:
                 current_app.logger.error("Supabase Storage não retornou URL assinada.")
                 abort(404)
+
+            # A API do Supabase pode retornar um caminho relativo
+            # (por exemplo, /object/sign/bucket/arquivo). Nesse caso,
+            # precisamos convertê-lo em uma URL absoluta do projeto.
+            if signed_url.startswith("/"):
+                supabase_url = current_app.config["SUPABASE_URL"].rstrip("/")
+                if signed_url.startswith("/storage/v1/"):
+                    signed_url = f"{supabase_url}{signed_url}"
+                else:
+                    signed_url = f"{supabase_url}/storage/v1{signed_url}"
+
             return redirect(signed_url)
         except Exception:
             current_app.logger.exception("Não foi possível gerar URL para a imagem.")
