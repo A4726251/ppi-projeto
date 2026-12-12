@@ -8,49 +8,55 @@ No terminal, dentro da pasta do projeto, instale as dependências:
 pip install -r requirements.txt
 ```
 
-Execute os testes:
+Para exibir o nome e o resultado de cada teste, execute:
 
 ```bash
-python -m pytest -q
+python -m pytest -v
 ```
 
-O comando acima corresponde ao utilizado na execução registrada na captura de tela.
+Para uma saída resumida, também é possível utilizar `python -m pytest -q`.
 
 ## Registro da execução real
 
-- **Data:** 12/12/2026 (data identificada pelo arquivo da captura enviada).
+- **Data:** 12/12/2026.
 - **Executado por:** Alysson Daniel.
-- **Commit testado:** não aparece na captura de tela; não foi possível identificá-lo.
-- **Comando executado:** `python -m pytest -q`.
+- **Commit testado:** não identificado nas evidências enviadas.
+- **Comando detalhado:** `python -m pytest -v`.
+- **Arquivo de testes:** `tests/test_system.py`.
+- **Testes executados:** 22.
 - **Testes aprovados:** 22.
 - **Testes com falha:** 0.
 - **Testes ignorados:** 0.
-- **Avisos (warnings):** 7.
-- **Tempo de execução:** 10,16 segundos.
-- **Resultado:** execução concluída com sucesso — **22 passed, 7 warnings in 10.16s**.
-- **Evidência:** captura de tela da execução no terminal do Windows, apresentada durante a atualização desta documentação.
+- **Resultado:** todos os 22 testes listados foram exibidos com o status `PASSED`.
+- **Tempo e avisos:** na execução resumida apresentada anteriormente, o Pytest informou 10,16 segundos e 7 avisos (warnings).
 
 ### Observação sobre os avisos
 
-A captura registra avisos de depreciação do WTForms relacionados ao uso de tuplas nas opções de campos SelectField. Esses avisos não impediram a execução: os 22 testes foram aprovados. A mensagem informa que esse uso deverá ser substituído por `SelectChoice` em uma versão futura do WTForms.
+Os 7 avisos registrados na execução resumida são avisos de depreciação do WTForms relacionados ao uso de tuplas nas opções de campos SelectField. Eles não impediram a execução dos testes. A mensagem recomenda utilizar `SelectChoice` em uma versão futura do WTForms.
 
 ## Matriz de cobertura
 
-A captura mostra o resumo final da execução e alguns nomes associados aos avisos, mas não apresenta a lista completa dos testes coletados. Por isso, não é possível confirmar somente por essa imagem quais testes cobrem cada fluxo abaixo.
+A lista detalhada abaixo foi transcrita da saída do comando `python -m pytest -v` enviada para a documentação. Todos os testes apresentados terminaram com `PASSED`.
 
 | Fluxo | Nome do teste existente | Resultado real | Evidência |
 |---|---|---|---|
-| Cadastro | `test_registration_creates_user_with_password_hash` | O nome aparece no resumo de avisos; o resultado geral da suíte foi aprovado. | Captura da execução |
-| Login e logout | Não identificável na captura | Não é possível separar o resultado por fluxo apenas pelo resumo. | Consultar arquivo de testes |
-| Permissões | Não identificável na captura | Não é possível separar o resultado por fluxo apenas pelo resumo. | Consultar arquivo de testes |
-| Registro de solicitação | Não identificável na captura | Não é possível separar o resultado por fluxo apenas pelo resumo. | Consultar arquivo de testes |
-| Validação de campos | `test_registration_rejects_mismatched_passwords`; `test_registration_rejects_duplicate_email` | Os nomes aparecem no resumo de avisos; o resultado geral da suíte foi aprovado. | Captura da execução |
-| Filtros e listagem | Não identificável na captura | Não é possível separar o resultado por fluxo apenas pelo resumo. | Consultar arquivo de testes |
-| Detalhes e histórico | `test_admin_can_update_report_and_create_history` | O nome aparece no resumo de avisos; o resultado geral da suíte foi aprovado. | Captura da execução |
-| Categorias | Não identificável na captura | Não é possível separar o resultado por fluxo apenas pelo resumo. | Consultar arquivo de testes |
-| Upload de imagem | Não identificável na captura | Não é possível separar o resultado por fluxo apenas pelo resumo. | Consultar arquivo de testes |
-| Persistência | Não identificável na captura | Não é possível separar o resultado por fluxo apenas pelo resumo. | Consultar arquivo de testes |
+| Página inicial e acesso | `test_home_redirects_anonymous_user_to_login`; `test_login_page_is_available` | 2 aprovados | Saída detalhada do Pytest enviada por Alysson |
+| Cadastro | `test_registration_creates_user_with_password_hash` | 1 aprovado | Saída detalhada do Pytest enviada por Alysson |
+| Validação do cadastro | `test_registration_rejects_mismatched_passwords`; `test_registration_rejects_duplicate_email` | 2 aprovados | Saída detalhada do Pytest enviada por Alysson |
+| Login e logout | `test_login_accepts_valid_credentials`; `test_login_rejects_invalid_password`; `test_logout_ends_session` | 3 aprovados | Saída detalhada do Pytest enviada por Alysson |
+| Permissões e autenticação | `test_report_list_requires_authentication`; `test_new_report_page_requires_authentication`; `test_regular_user_cannot_access_admin_dashboard`; `test_regular_user_cannot_create_category` | 4 aprovados | Saída detalhada do Pytest enviada por Alysson |
+| Registro de solicitação | `test_authenticated_user_can_open_report_form`; `test_report_creation_persists_report_and_initial_history` | 2 aprovados | Saída detalhada do Pytest enviada por Alysson |
+| Validação de solicitação | `test_report_form_rejects_invalid_fields`; `test_new_report_rejects_inactive_category` | 2 aprovados | Saída detalhada do Pytest enviada por Alysson |
+| Upload de imagem | `test_report_creation_accepts_photo` | 1 aprovado | Saída detalhada do Pytest enviada por Alysson |
+| Filtros e listagem | `test_report_filters_by_category_status_and_location` | 1 aprovado | Saída detalhada do Pytest enviada por Alysson |
+| Detalhes da solicitação | `test_report_detail_returns_not_found_for_missing_report` | 1 aprovado | Saída detalhada do Pytest enviada por Alysson |
+| Histórico e atualização | `test_admin_can_update_report_and_create_history` | 1 aprovado | Saída detalhada do Pytest enviada por Alysson |
+| Categorias | `test_admin_can_create_category`; `test_admin_can_deactivate_category` | 2 aprovados | Saída detalhada do Pytest enviada por Alysson |
 
-**Importante:** os nomes listados na matriz são os que aparecem na seção de avisos da captura, e não representam necessariamente todos os testes executados. Para preencher os demais fluxos com precisão, é necessário conferir o conteúdo de `tests/test_system.py` e, se necessário, executar os testes com saída detalhada.
+**Total: 22 testes aprovados.**
 
-A execução registrada comprova que 22 testes passaram nessa ocasião. A identificação do commit testado e a associação individual de cada teste aos fluxos da matriz dependem de evidências adicionais.
+## Conclusão
+
+A execução detalhada demonstra que os 22 testes listados em `tests/test_system.py` foram aprovados. A suíte verifica páginas e autenticação, cadastro, permissões, registro e consulta de solicitações, filtros, histórico, categorias e envio de fotografia.
+
+O hash do commit correspondente a essa execução não foi informado na saída enviada e, portanto, permanece não identificado.
