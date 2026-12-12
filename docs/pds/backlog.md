@@ -7,7 +7,7 @@ As tarefas abaixo organizam o backlog funcional descrito na documentação do pr
 - **Descrição:** Configurar a aplicação Flask e a persistência relacional com SQLite.
 - **Critérios de aceite:** aplicação inicia conforme o README; tabelas são criadas; registros persistem após reiniciar.
 - **Sprint:** não confirmada.
-- **Responsável informado:** Alysson.
+- **Responsável:** Alysson.
 - **Estado:** verificar no Project.
 - **Evidência:** inserir link real de commit ou execução.
 
@@ -16,7 +16,7 @@ As tarefas abaixo organizam o backlog funcional descrito na documentação do pr
 - **Descrição:** Implementar cadastro, login, logout e perfis de usuário e gestor.
 - **Critérios de aceite:** cadastro válido funciona; senhas são armazenadas com hash; páginas administrativas são restritas.
 - **Sprint:** não confirmada.
-- **Responsável informado:** Alysson.
+- **Responsável:** Alysson.
 - **Estado:** verificar no Project.
 - **Evidência:** inserir teste, commit ou captura real.
 
@@ -25,7 +25,7 @@ As tarefas abaixo organizam o backlog funcional descrito na documentação do pr
 - **Descrição:** Permitir o registro de problemas com categoria, local, descrição e foto opcional.
 - **Critérios de aceite:** usuário autenticado envia solicitação válida; dados aparecem nos detalhes e permanecem salvos; entradas inválidas são rejeitadas.
 - **Sprint:** não confirmada.
-- **Responsável informado:** Alysson.
+- **Responsável:** Alysson.
 - **Estado:** verificar no Project.
 - **Evidência:** inserir teste, commit ou captura real.
 
@@ -34,7 +34,7 @@ As tarefas abaixo organizam o backlog funcional descrito na documentação do pr
 - **Descrição:** Disponibilizar listagem, detalhes, filtros e histórico das solicitações.
 - **Critérios de aceite:** filtros funcionam e podem ser combinados; registros inexistentes retornam 404; mudanças ficam registradas.
 - **Sprint:** não confirmada.
-- **Responsável informado:** Alysson.
+- **Responsável:** Alysson.
 - **Estado:** verificar no Project.
 - **Evidência:** inserir teste, commit ou captura real.
 
@@ -43,7 +43,7 @@ As tarefas abaixo organizam o backlog funcional descrito na documentação do pr
 - **Descrição:** Permitir que gestores cadastrem, editem e desativem categorias.
 - **Critérios de aceite:** operações administrativas funcionam; usuários comuns não acessam essas funções; categorias inativas não podem ser usadas em novas solicitações.
 - **Sprint:** não confirmada.
-- **Responsável informado:** Alysson.
+- **Responsável:** Alysson.
 - **Estado:** verificar no Project.
 - **Evidência:** inserir teste, commit ou captura real.
 
@@ -52,7 +52,7 @@ As tarefas abaixo organizam o backlog funcional descrito na documentação do pr
 - **Descrição:** Implementar e executar testes de sistema dos principais fluxos.
 - **Critérios de aceite:** pelo menos 16 testes de sistema executáveis; cobertura da interação até resposta/persistência; `pytest -q` executa sem falhas.
 - **Sprint:** não confirmada.
-- **Responsável informado:** Alysson.
+- **Responsável:** Alysson.
 - **Estado:** Concluído — 22 testes aprovados localmente e execução automática aprovada no GitHub Actions.
 - **Evidência local:** captura da execução de `python -m pytest -q`: **22 passed, 7 warnings in 10.16s**. Os avisos são de depreciação do WTForms; não houve falhas.
 - **Evidência CI:** [execução do GitHub Actions concluída com sucesso](https://github.com/A4726251/ppi-projeto/actions/runs/48455049356).
@@ -62,10 +62,10 @@ As tarefas abaixo organizam o backlog funcional descrito na documentação do pr
 - **Descrição:** Atualizar documentação, quadro, evidências e contribuição individual.
 - **Critérios de aceite:** README permite configurar e testar; GitHub Project reflete o trabalho real; sprints e contribuições estão documentadas.
 - **Sprint:** não confirmada.
-- **Responsável informado:** Alysson.
+- **Responsável:** Alysson.
 - **Estado:** em conferência.
 - **Evidência:** [GitHub Projects — Projeto 1](https://github.com/users/A4726251/projects/1), documentação e commits.
 
 ## Observação sobre publicação
 
-A publicação em hospedagem externa **não é requisito desta entrega**, conforme informado pelo grupo. A execução e a demonstração do sistema serão locais. O arquivo `render.yaml` permanece como configuração opcional e não representa uma pendência.
+A publicação em hospedagem externa **não é requisito desta entrega**, conforme definido para esta entrega. A execução e a demonstração do sistema serão locais. O arquivo `render.yaml` permanece como configuração opcional e não representa uma pendência.
