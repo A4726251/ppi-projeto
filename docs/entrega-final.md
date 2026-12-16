@@ -62,7 +62,7 @@ A execução também pode ser feita de forma resumida:
 python -m pytest -q
 ```
 
-A matriz de cobertura e o registro da execução estão em [docs/pds/execucao-testes.md](./pds/execucao-testes.md).
+A matriz de cobertura e o registro da execução estão em [documentação completa do PDS](./pds/README_PDS.md).
 
 ## 6. Planejamento e acompanhamento das tarefas
 
@@ -78,10 +78,7 @@ As tarefas possuem descrição, critérios de aceite e indicação de responsáv
 **Histórico de commits:** [consultar todos os commits do repositório](https://github.com/A4726251/ppi-projeto/commits/main). As datas dos commits identificam os dias com registros versionados, mas não comprovam, sozinhas, todo o período de trabalho realizado.
 
 Documentos complementares:
-- [Backlog priorizado](./pds/backlog.md)
-- [Registro retrospectivo do desenvolvimento](./pds/registro-retrospectivo-desenvolvimento.md)
-- [Contribuições individuais](./pds/contribuicoes.md)
-- [Evidências dos testes](./pds/execucao-testes.md)
+- [Documentação completa do PDS](./pds/README_PDS.md)
 
 ## 7. Responsabilidade pelo desenvolvimento
 
