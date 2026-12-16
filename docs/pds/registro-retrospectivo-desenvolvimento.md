@@ -10,11 +10,22 @@
 
 ## 2. Nota metodológica
 
-Este documento foi elaborado retrospectivamente a partir das funcionalidades existentes no projeto, da documentação, do backlog e do histórico disponível no GitHub. Como não há registro confiável da quantidade, da duração ou das datas de cada sprint original, as atividades abaixo foram organizadas em **ciclos de trabalho retrospectivos**, e não apresentadas como sprints oficiais com datas inventadas.
+Este documento foi elaborado retrospectivamente a partir das funcionalidades existentes no projeto, da documentação, do backlog e do histórico de commits do GitHub. As datas disponíveis foram recuperadas considerando todos os dias em que houve commits no repositório. O histórico consultado registra atividade em **30/10/2026, 10/12/2026, 12/12/2026 e 16/12/2026**.
 
-A organização em ciclos serve para demonstrar o planejamento por etapas, as responsabilidades individuais e o trabalho realizado. Ela não substitui registros contemporâneos de sprint que não foram produzidos durante o desenvolvimento.
+Essas são datas comprovadas de commits, não necessariamente os únicos dias em que houve trabalho. Como não há registros de planejamento que confirmem a quantidade, a duração e os limites das sprints originais, as atividades abaixo continuam organizadas em **ciclos de trabalho retrospectivos**, sem apresentá-los como sprints oficiais. Os ciclos agrupam as entregas por assunto; as datas de commits servem como evidência cronológica, não como datas inventadas de início e término de cada ciclo.
 
-## 3. Responsabilidade e divisão do trabalho
+## 3. Datas de atividade comprovadas pelo histórico do GitHub
+
+| Data de commit | Atividades registradas no histórico |
+|---|---|
+| **30/10/2026** | Primeiro commit do repositório, marcando o início do histórico público do projeto. |
+| **10/12/2026** | Commits de desenvolvimento e correção da aplicação, compatibilidade com a Vercel, configuração do PostgreSQL/Supabase, testes, integração contínua e documentação do PDS. |
+| **12/12/2026** | Commits de integração e correção do Supabase Storage para fotografias, ajustes de acesso às solicitações arquivadas, execução/documentação de testes e atualização dos documentos de entrega. |
+| **16/12/2026** | Commits do documento final consolidado e inclusão de seu link no README. |
+
+**Fonte:** histórico de commits do repositório [A4726251/ppi-projeto](https://github.com/A4726251/ppi-projeto/commits/main). As datas acima correspondem aos dias com commits encontrados no histórico consultado. Elas não devem ser interpretadas como calendário completo de trabalho ou como datas oficiais de sprints.
+
+## 4. Responsabilidade e divisão do trabalho
 
 Como o projeto foi desenvolvido individualmente, não houve divisão de tarefas entre integrantes. O planejamento, a implementação, a configuração do banco de dados, a interface, os testes, a documentação e os ajustes foram de responsabilidade de **Alysson Daniel**.
 
@@ -22,7 +33,7 @@ Como o projeto foi desenvolvido individualmente, não houve divisão de tarefas 
 |---|---|
 | Alysson Daniel | Planejamento, organização do backlog, desenvolvimento do sistema, banco de dados, interface, autenticação, funcionalidades administrativas, testes, documentação e ajustes para execução/publicação. |
 
-## 4. Registros retrospectivos dos ciclos de trabalho
+## 5. Registros retrospectivos dos ciclos de trabalho
 
 ### Ciclo de trabalho 1 — Estruturação da aplicação e persistência
 
@@ -105,7 +116,7 @@ Como o projeto foi desenvolvido individualmente, não houve divisão de tarefas 
 - [Normalização da URL do Supabase](https://github.com/A4726251/ppi-projeto/commit/53862efa0efd46b5832fd00f43847b180f2ff4b9).
 - [Atualização do roteiro de apresentação](https://github.com/A4726251/ppi-projeto/commit/690c1b52407cf291a738fec04b11f0d57004186c).
 
-## 5. Acompanhamento do planejamento
+## 6. Acompanhamento do planejamento
 
 O backlog do projeto reúne as principais entregas funcionais. O quadro GitHub Projects é utilizado para visualizar o andamento das tarefas nas colunas **A Fazer**, **Em Andamento**, **Em Teste** e **Concluído**.
 
@@ -115,8 +126,8 @@ O backlog do projeto reúne as principais entregas funcionais. O quadro GitHub P
 
 O estado atual de cada cartão deve ser conferido diretamente no quadro. Este documento não atribui estados individuais que não tenham sido verificados.
 
-## 6. Considerações finais
+## 7. Considerações finais
 
 O IFCM Cuida foi desenvolvido por um único integrante, que concentrou as atividades de planejamento, implementação, testes e documentação. Para este registro, o trabalho foi organizado em quatro ciclos retrospectivos que agrupam as principais frentes de desenvolvimento.
 
-As datas, a duração e a quantidade das sprints originais não foram recuperadas. Por esse motivo, não foram criadas datas fictícias nem atribuídos períodos específicos às etapas. Caso sejam encontrados registros originais de planejamento, este documento poderá ser atualizado para refletir a divisão real das sprints.
+As datas, a duração e a quantidade das sprints originais não foram recuperadas. Por esse motivo, não foram criadas datas fictícias nem atribuídos períodos específicos às etapas. As datas de commits recuperadas estão registradas na seção 3 e devem ser usadas como evidência dos dias com atividade versionada. Elas não comprovam, isoladamente, a divisão real das sprints.
