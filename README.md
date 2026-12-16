@@ -151,6 +151,10 @@ Outros cuidados antes de uso institucional:
 - Para uso real, definir política de retenção, privacidade, backup, recuperação de senha e revisão institucional dos perfis de gestor.
 - Os registros individuais e as datas das sprints devem refletir o histórico real do desenvolvimento individual.
 
+## Documento final de entrega
+
+O documento consolidado com os links obrigatórios para avaliação e a comparação entre funcionalidades planejadas e implementadas está em [docs/entrega-final.md](docs/entrega-final.md).
+
 ## Apresentação final e entrega
 
 O roteiro completo para a apresentação de 7 minutos, com demonstração das funcionalidades e checklist, está em [docs/pds/apresentacao-final.md](docs/pds/apresentacao-final.md).
