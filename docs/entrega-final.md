@@ -73,7 +73,9 @@ O planejamento e o acompanhamento das tarefas estão disponíveis no [GitHub Pro
 3. Em Teste
 4. Concluído
 
-As tarefas possuem descrição, critérios de aceite e indicação de responsável. As etapas de trabalho foram organizadas retrospectivamente em ciclos, pois não foram recuperados registros suficientes para confirmar a quantidade, duração e datas das sprints originais. Portanto, os ciclos retrospectivos não devem ser interpretados como sprints oficiais com datas comprovadas.
+As tarefas possuem descrição, critérios de aceite e indicação de responsável. O histórico de commits do GitHub registra atividade nos dias **30/10/2026, 10/12/2026, 12/12/2026 e 16/12/2026**. Essas datas são evidências dos dias em que houve commits no repositório. As atividades foram agrupadas em ciclos retrospectivos por tema, pois não foram recuperados registros suficientes para confirmar a quantidade, duração e datas de início e término das sprints originais. Portanto, os ciclos não devem ser interpretados como sprints oficiais.
+
+**Histórico de commits:** [consultar todos os commits do repositório](https://github.com/A4726251/ppi-projeto/commits/main). As datas dos commits identificam os dias com registros versionados, mas não comprovam, sozinhas, todo o período de trabalho realizado.
 
 Documentos complementares:
 - [Backlog priorizado](./pds/backlog.md)
