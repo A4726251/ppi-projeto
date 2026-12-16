@@ -165,7 +165,7 @@ Links para a avaliação:
 - **Aplicação na nuvem:** https://ifcmcuida.vercel.app
 - **Repositório:** https://github.com/A4726251/ppi-projeto
 - **GitHub Projects:** https://github.com/users/A4726251/projects/1
-- **Etapas retrospectivas do desenvolvimento:** [abrir documento](docs/pds/registro-retrospectivo-desenvolvimento.md)
+- **Etapas retrospectivas do desenvolvimento:** [abrir documento](docs/pds/README_PDS.md)
 
 ### Acesso do professor
 
