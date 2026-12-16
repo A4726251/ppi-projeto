@@ -105,8 +105,9 @@ O histórico de commits permite identificar os seguintes **marcos de atividade**
 | **30/10/2026** | Primeiro commit do repositório, marcando o início do histórico público do projeto. |
 | **10/12/2026** | Concentração de commits relacionados à documentação do PDS, testes e integração contínua, configuração do PostgreSQL/Supabase e compatibilidade com a Vercel. |
 | **12/12/2026** | Integração e correções do Supabase Storage para fotografias, regra de acesso às solicitações arquivadas e finalização dos registros e documentos do PDS. |
+| **16/12/2026** | Consolidação do documento final de entrega e inclusão do link no README. |
 
-Esses marcos foram organizados em etapas retrospectivas, e não como datas oficiais de sprints, pois o histórico disponível não registra os períodos completos de planejamento e execução de cada sprint. Consulte o **[Registro retrospectivo das etapas de desenvolvimento](docs/pds/registro-retrospectivo-desenvolvimento.md)** para ver as atividades agrupadas por ciclo.
+Essas datas correspondem aos dias em que há commits registrados no histórico do GitHub: [consultar histórico completo](https://github.com/A4726251/ppi-projeto/commits/main). Elas comprovam atividade versionada nessas datas, mas não necessariamente todos os dias de trabalho. As etapas foram organizadas retrospectivamente, e não como datas oficiais de sprints, pois o histórico disponível não registra os períodos completos de planejamento e execução de cada sprint. Consulte o **[Registro retrospectivo das etapas de desenvolvimento](docs/pds/registro-retrospectivo-desenvolvimento.md)** para ver as atividades agrupadas por ciclo.
 
 | Prioridade | Tarefa | Descrição | Critérios de aceite |
 |---|---|---|---|
