@@ -79,7 +79,7 @@ Os testes exercitam formulários, autenticação, autorização, filtros, persis
 python -m pytest -q
 ```
 
-A execução local detalhada registrada em 12/12/2026 apresentou **22 testes aprovados**. Consulte [as evidências e a matriz de cobertura](docs/pds/execucao-testes.md). Os 7 avisos exibidos são avisos de depreciação do WTForms, não falhas.
+A execução local detalhada registrada em 12/12/2026 apresentou **22 testes aprovados**. Consulte o [documento consolidado do PDS](docs/pds/README_PDS.md), que reúne a matriz de cobertura e o registro da execução. Os 7 avisos exibidos são avisos de depreciação do WTForms, não falhas.
 
 ### Integração contínua
 
@@ -107,7 +107,7 @@ O histórico de commits permite identificar os seguintes **marcos de atividade**
 | **12/12/2026** | Integração e correções do Supabase Storage para fotografias, regra de acesso às solicitações arquivadas e finalização dos registros e documentos do PDS. |
 | **16/12/2026** | Consolidação do documento final de entrega e inclusão do link no README. |
 
-Essas datas correspondem aos dias em que há commits registrados no histórico do GitHub: [consultar histórico completo](https://github.com/A4726251/ppi-projeto/commits/main). Elas comprovam atividade versionada nessas datas, mas não necessariamente todos os dias de trabalho. As etapas foram organizadas retrospectivamente, e não como datas oficiais de sprints, pois o histórico disponível não registra os períodos completos de planejamento e execução de cada sprint. Consulte o **[Registro retrospectivo das etapas de desenvolvimento](docs/pds/registro-retrospectivo-desenvolvimento.md)** para ver as atividades agrupadas por ciclo.
+Essas datas correspondem aos dias em que há commits registrados no histórico do GitHub: [consultar histórico completo](https://github.com/A4726251/ppi-projeto/commits/main). Elas comprovam atividade versionada nessas datas, mas não necessariamente todos os dias de trabalho. As etapas foram organizadas retrospectivamente, e não como datas oficiais de sprints, pois o histórico disponível não registra os períodos completos de planejamento e execução de cada sprint. Consulte o **[documento consolidado do PDS](docs/pds/README_PDS.md)** para ver o backlog, os ciclos retrospectivos, as contribuições e as evidências de testes.
 
 | Prioridade | Tarefa | Descrição | Critérios de aceite |
 |---|---|---|---|
